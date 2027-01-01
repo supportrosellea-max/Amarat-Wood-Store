@@ -4,7 +4,7 @@ import { Menu, Phone, MapPin, MessageCircle, ArrowRight, Layers, Store, ShieldCh
 type Product={id:string,name:string,category:string,description:string,image:string};
 const initial:Product[]=[
 {id:'1',name:'Premium Teak Timber',category:'Timber & Teak Wood',description:'Quality timber options for a range of woodworking and construction needs.',image:'https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=900&q=80'},
-{id:'2',name:'Designer Wooden Doors',category:'Wooden Doors',description:'Explore classic and contemporary wooden door styles.',image:'https://images.unsplash.com/photo- двери?auto=format&fit=crop&w=900&q=80'},
+{id:'2',name:'Designer Wooden Doors',category:'Wooden Doors',description:'Explore classic and contemporary wooden door styles.',image:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80'},
 {id:'3',name:'Door & Window Frames',category:'Door & Window Frames',description:'Wooden frames for doors and windows.',image:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80'},
 {id:'4',name:'Plywood Sheets',category:'Plywood',description:'Plywood choices for furniture, interiors and projects.',image:'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80'},
 {id:'5',name:'Decorative Laminates',category:'Laminates',description:'Decorative laminate options for finishing and interiors.',image:'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80'},
